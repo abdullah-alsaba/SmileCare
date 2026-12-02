@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="favicon-grad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#favicon-grad)"/>
+  <path d="M44 28C32.8 28 24 37.2 24 49.5C24 62 30 75.8 34.4 90.2C37.2 99.6 40 108 46.2 108C51.6 108 53.5 95.2 58.2 86.2C60.6 81.8 67.4 81.8 69.8 86.2C74.5 95.2 76.4 108 81.8 108C88 108 90.8 99.6 93.6 90.2C98 75.8 104 62 104 49.5C104 37.2 95.2 28 84 28C76.2 28 70.8 32.4 64 32.4C57.2 32.4 51.8 28 44 28Z" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

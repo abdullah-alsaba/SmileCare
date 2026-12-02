@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120" fill="none">
+  <defs>
+    <linearGradient id="smilecare-grad" x1="16" y1="16" x2="104" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="120" rx="20" fill="#FFFFFF"/>
+  <rect x="16" y="16" width="88" height="88" rx="20" fill="url(#smilecare-grad)"/>
+  <path d="M45 36C36.8 36 31 42.5 31 51.5C31 60.5 35.2 70.5 38.4 81C40.5 88.2 42.5 94.8 47 94.8C50.9 94.8 52.2 85.2 55.6 78.6C57.4 75.5 62.6 75.5 64.4 78.6C67.8 85.2 69.1 94.8 73 94.8C77.5 94.8 79.5 88.2 81.6 81C84.8 70.5 89 60.5 89 51.5C89 42.5 83.2 36 75 36C69.2 36 65.2 39.2 60 39.2C54.8 39.2 50.8 36 45 36Z" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="66" fill="#1E293B" font-family="Poppins, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">SmileCare</text>
+  <text x="126" y="92" fill="#64748B" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="600" letter-spacing="2.4">DENTAL CLINIC</text>
+</svg>
