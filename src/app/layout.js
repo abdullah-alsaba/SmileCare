@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://smilecare-dental.vercel.app"),
+  metadataBase: new URL("https://smilecare-eta-one.vercel.app"),
   title: {
     default: "SmileCare Dental — Painless, Modern Dental Care",
     template: "%s | SmileCare Dental",
@@ -39,7 +39,7 @@ export const metadata = {
     siteName: "SmileCare Dental",
     images: [
       {
-        url: "/og-image.png", 
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "SmileCare Dental Clinic",
