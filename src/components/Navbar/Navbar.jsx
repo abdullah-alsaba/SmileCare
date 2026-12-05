@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
+import Button from "../Button/Button";
 
 const Navbar = () => {
   const pathname = usePathname();
@@ -55,21 +56,11 @@ const Navbar = () => {
             })}
           </ul>
 
-          <Link
-            href="/book"
-            className="bg-[#0D9488] hover:bg-[#0F766E] text-white px-6 py-2.5 rounded-full text-[15px] font-medium transition-colors"
-          >
-            Book Appointment
-          </Link>
+          <Button size="md" />
         </div>
 
         <div className="flex md:hidden items-center gap-3">
-          <Link
-            href="/book"
-            className="bg-[#0D9488] text-white px-4 py-2 rounded-full text-xs font-semibold"
-          >
-            Book Appointment
-          </Link>
+          <Button size="sm" />
 
           <button
             onClick={() => setIsOpen(!isOpen)}
