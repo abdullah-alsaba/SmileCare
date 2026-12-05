@@ -6,8 +6,8 @@ import {
   CalendarDays,
   Phone,
   ShieldCheck,
+  Smile,
   Star,
-  Users,
 } from "lucide-react";
 import Button from "../Button/Button";
 
@@ -32,7 +32,7 @@ const heroStats = [
     value: "5,000+",
     label: "Happy Patients",
     mobileLabel: "Patients",
-    icon: Users,
+    icon: Smile,
     iconColor: "text-[#0D9488]",
     iconBg: "bg-[#CCFBF1]/60",
   },
@@ -40,7 +40,13 @@ const heroStats = [
 
 const Hero = () => {
   return (
-    <section className="relative overflow-x-clip bg-gradient-to-br from-[#F0FDFA] via-[#F7FEFC] to-white py-10 sm:py-14 lg:py-20">
+    <section
+      className="relative overflow-x-clip py-10 sm:py-14 lg:py-20"
+      style={{
+        background:
+          "radial-gradient(ellipse 68% 85% at 84% 18%, rgba(204, 251, 241, 0.72) 0%, rgba(240, 253, 250, 0.5) 45%, #ffffff 80%)",
+      }}
+    >
       <div className="max-w-360 mx-auto px-5 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           {/* Left Content */}
@@ -78,7 +84,7 @@ const Hero = () => {
                 href="tel:+14155550194"
                 variant="outline"
                 size="lg"
-                className="w-full sm:w-auto min-h-12"
+                className="w-full sm:w-auto min-h-12 border-[#0D9488]/60 text-[#0F766E]"
               >
                 <Phone className="w-4 h-4 text-[#0D9488] shrink-0" />
                 <span>Call Now</span>
@@ -118,8 +124,15 @@ const Hero = () => {
 
           {/* Right Image Showcase */}
           <div className="lg:col-span-6 min-w-0">
-            <div className="relative mx-auto max-w-lg lg:max-w-none">
-              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] sm:rounded-[3.5rem] rounded-tl-[4.5rem] sm:rounded-tl-[6.5rem] rounded-br-[4.5rem] sm:rounded-br-[6.5rem] border-[6px] border-[#CCFBF1] bg-[#E6F7F5] shadow-xl">
+            <div className="relative mx-auto max-w-lg lg:max-w-xl">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-4 rounded-full bg-[#99F6E4]/25 blur-2xl"
+              />
+              <div
+                className="relative aspect-[1.18/1] w-full overflow-hidden border-[8px] border-white/95 ring-1 ring-[#CCFBF1]/80 bg-[#E6F7F5] shadow-[0_20px_50px_rgba(13,148,136,0.12)]"
+                style={{ borderRadius: "56% 44% 52% 48% / 54% 46% 54% 46%" }}
+              >
                 <Image
                   src="/doctor_patient.png"
                   alt="Smiling dentist consulting with a happy patient at SmileCare Dental"
@@ -131,8 +144,8 @@ const Hero = () => {
               </div>
 
               {/* Floating Info Badge */}
-              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-4 sm:left-4 md:left-6 bg-white/95 backdrop-blur-sm border border-[#E2E8F0] rounded-2xl px-4 py-3 shadow-lg flex items-center gap-3 max-w-xs mx-auto sm:mx-0">
-                <span className="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-[#CCFBF1]/70 text-[#0D9488] shrink-0">
+              <div className="mt-4 sm:mt-0 sm:absolute sm:bottom-3 sm:-left-4 lg:-left-6 bg-white/95 backdrop-blur-sm border border-[#E2E8F0]/90 rounded-2xl px-4 py-3 shadow-[0_12px_30px_rgba(15,23,42,0.08)] flex items-center gap-3 max-w-xs mx-auto sm:mx-0">
+                <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[#F0FDFA] border border-[#CCFBF1] text-[#0D9488] shrink-0">
                   <ShieldCheck className="w-5 h-5" />
                 </span>
                 <div className="min-w-0">
