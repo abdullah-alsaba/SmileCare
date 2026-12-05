@@ -1,5 +1,5 @@
 import React from "react";
-import { UserRound } from "lucide-react";
+import Image from "next/image";
 
 const doctors = [
   {
@@ -7,21 +7,21 @@ const doctors = [
     specialty: "Cosmetic & General Dentist",
     credentials: "DDS, UCSF School of Dentistry",
     experience: "15 Years Experience",
-    initials: "EV",
+    image: "/dr elena.jpeg",
   },
   {
     name: "Dr. Marcus Chen",
     specialty: "Specialist Orthodontist",
     credentials: "DMD, MS, Harvard Dental Medicine",
     experience: "12 Years Experience",
-    initials: "MC",
+    image: "/dr marcus.jpeg",
   },
   {
     name: "Dr. Priya Nair",
     specialty: "Pediatric Dentist",
     credentials: "DDS, UCLA Pediatric Residency",
     experience: "10 Years Experience",
-    initials: "PN",
+    image: "/dr priya.jpeg",
   },
 ];
 
@@ -45,14 +45,14 @@ const Doctors = () => {
               key={doctor.name}
               className="bg-white border border-[#E2E8F0]/90 rounded-2xl p-6 sm:p-8 text-center shadow-[0_2px_10px_rgba(15,23,42,0.03)] hover:shadow-md hover:border-[#99F6E4] transition-all flex flex-col items-center min-w-0"
             >
-              <div
-                aria-hidden="true"
-                className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-[#CCFBF1] bg-gradient-to-br from-[#F0FDFA] to-[#CCFBF1]/60 flex items-center justify-center shadow-2xs"
-              >
-                <UserRound className="w-10 h-10 sm:w-11 sm:h-11 text-[#0D9488]/60" />
-                <span className="absolute -bottom-1.5 px-2.5 py-0.5 rounded-full bg-white border border-[#CCFBF1] text-[11px] font-semibold text-[#0F766E] shadow-2xs">
-                  {doctor.initials}
-                </span>
+              <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-[#CCFBF1] bg-[#F0FDFA] overflow-hidden shadow-2xs shrink-0">
+                <Image
+                  src={doctor.image}
+                  alt={`${doctor.name}, ${doctor.specialty}`}
+                  fill
+                  sizes="(max-width: 768px) 96px, 112px"
+                  className="object-cover object-top"
+                />
               </div>
 
               <h3 className="mt-5 text-lg font-bold text-[#0F172A]">
