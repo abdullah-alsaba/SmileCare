@@ -1,5 +1,6 @@
 import BookingSection from "@/components/BookingSection/BookingSection";
 import Doctors from "@/components/Doctors/Doctors";
+import Footer from "@/components/Footer/Footer";
 import Hero from "@/components/Hero/Hero";
 import Navbar from "@/components/Navbar/Navbar";
 import Services from "@/components/Services/Services";
@@ -8,7 +9,7 @@ import WhyChooseUs from "@/components/WhyChooseUs/WhyChooseUs";
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col">
+    <div id="top" className="min-h-screen flex flex-col">
       <Navbar />
       <main className="flex-1">
         <Hero />
@@ -18,6 +19,7 @@ export default function Home() {
         <Testimonials />
         <BookingSection />
       </main>
+      <Footer />
     </div>
   );
 }

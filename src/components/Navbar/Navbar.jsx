@@ -12,16 +12,16 @@ const Navbar = () => {
 
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "Services", href: "/services" },
-    { name: "About", href: "/about" },
-    { name: "Doctors", href: "/doctors" },
-    { name: "Testimonials", href: "/testimonials" },
-    { name: "Contact", href: "/contact" },
+    { name: "Services", href: "/#services" },
+    { name: "About", href: "/#about" },
+    { name: "Doctors", href: "/#doctors" },
+    { name: "Testimonials", href: "/#testimonials" },
+    { name: "Contact", href: "/#contact" },
   ];
 
   return (
     <nav className="bg-white w-full sticky top-0 z-50 shadow-sm border-b border-gray-100">
-      <div className="max-w-360 mx-auto px-6 lg:px-8 flex justify-between items-center h-20">
+      <div className="max-w-360 mx-auto px-5 sm:px-6 lg:px-8 flex justify-between items-center h-20">
         <div className="shrink-0">
           <Link href="/">
             <Image
@@ -35,8 +35,8 @@ const Navbar = () => {
           </Link>
         </div>
 
-        <div className="hidden md:flex items-center gap-8 lg:gap-10">
-          <ul className="flex gap-6 lg:gap-8">
+        <div className="hidden md:flex items-center gap-6 lg:gap-10">
+          <ul className="flex gap-5 lg:gap-8">
             {navLinks.map((link) => {
               const active = pathname === link.href;
               return (
@@ -63,8 +63,11 @@ const Navbar = () => {
           <Button size="sm" />
 
           <button
+            type="button"
             onClick={() => setIsOpen(!isOpen)}
-            className="text-gray-600 hover:text-[#0D9488] focus:outline-none"
+            aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={isOpen}
+            className="text-gray-600 hover:text-[#0D9488] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D9488] rounded-md p-1.5"
           >
             <svg
               className="w-6 h-6"

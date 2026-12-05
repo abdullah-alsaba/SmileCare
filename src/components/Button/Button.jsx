@@ -18,7 +18,7 @@ const sizeClasses = {
 
 const Button = ({
   children = "Book Appointment",
-  href = "/book",
+  href = "/#book",
   variant = "primary",
   size = "responsive",
   className = "",
