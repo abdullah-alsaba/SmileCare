@@ -1,6 +1,8 @@
+import Doctors from "@/components/Doctors/Doctors";
 import Hero from "@/components/Hero/Hero";
 import Navbar from "@/components/Navbar/Navbar";
 import Services from "@/components/Services/Services";
+import Testimonials from "@/components/Testimonials/Testimonials";
 import WhyChooseUs from "@/components/WhyChooseUs/WhyChooseUs";
 
 export default function Home() {
@@ -11,6 +13,8 @@ export default function Home() {
         <Hero />
         <Services />
         <WhyChooseUs />
+        <Doctors />
+        <Testimonials />
       </main>
     </div>
   );
