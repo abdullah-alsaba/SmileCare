@@ -1,12 +1,17 @@
 import Hero from "@/components/Hero/Hero";
 import Navbar from "@/components/Navbar/Navbar";
-import Image from "next/image";
+import Services from "@/components/Services/Services";
+import WhyChooseUs from "@/components/WhyChooseUs/WhyChooseUs";
 
 export default function Home() {
   return (
-    <div>
+    <div className="min-h-screen flex flex-col">
       <Navbar />
-      <Hero/>
+      <main className="flex-1">
+        <Hero />
+        <Services />
+        <WhyChooseUs />
+      </main>
     </div>
   );
 }
